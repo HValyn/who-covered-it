@@ -1,0 +1,14 @@
+[
+  {"name": "Dawn", "region": "Pakistan", "feed": "https://www.dawn.com/feeds/home"},
+  {"name": "Geo News", "region": "Pakistan", "feed": "https://www.geo.tv/rss/1/1"},
+  {"name": "Express Tribune", "region": "Pakistan", "feed": "https://tribune.com.pk/feed/home"},
+  {"name": "ARY News", "region": "Pakistan", "feed": "https://arynews.tv/feed/"},
+  {"name": "Business Recorder", "region": "Pakistan", "feed": "https://www.brecorder.com/feeds/latest-news"},
+  {"name": "BBC News", "region": "World", "feed": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"name": "The Guardian", "region": "World", "feed": "https://www.theguardian.com/world/rss"},
+  {"name": "NPR", "region": "World", "feed": "https://feeds.npr.org/1004/rss.xml"},
+  {"name": "DW", "region": "World", "feed": "https://rss.dw.com/rdf/rss-en-world"},
+  {"name": "France 24", "region": "World", "feed": "https://www.france24.com/en/rss"},
+  {"name": "ABC Australia", "region": "World", "feed": "https://www.abc.net.au/news/feed/51120/rss.xml"},
+  {"name": "UN News", "region": "World", "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"}
+]

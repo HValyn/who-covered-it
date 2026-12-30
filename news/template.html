@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Who covered it? Today's headlines, grouped</title>
+<meta name="description" content="Headlines from Pakistani and world news outlets, grouped by story and updated about once an hour.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23184e3b'/><path d='M7 10h18M7 16h18M7 22h11' stroke='white' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Who covered it?</h1>
+  <p>Headlines from the last 24 hours, grouped by story, so you can see how different outlets report the same event.</p>
+  <p class="meta">Updated %%UPDATED%% &middot; %%TOTAL%% headlines from %%OUTLETS%% outlets.%%NOTE%%</p>
+  <p id="stale" role="status" hidden>This page has not updated for a while, so newer stories may be missing.</p>
+  <div id="tools" hidden>
+    <label for="search">Search headlines</label>
+    <input id="search" type="search" autocomplete="off">
+    <div role="group" aria-label="Show news from">
+      <button type="button" data-show="" aria-pressed="true">All</button>
+      <button type="button" data-show="Pakistan" aria-pressed="false">Pakistan</button>
+      <button type="button" data-show="World" aria-pressed="false">World</button>
+    </div>
+  </div>
+</header>
+<main>
+  <p id="none" role="status" hidden>No headlines match.</p>
+  <section aria-labelledby="shared"><h2 id="shared">Covered by several outlets</h2>
+%%SHARED%%
+  </section>
+  <section aria-labelledby="latest"><h2 id="latest">Other recent headlines</h2>
+  <ul class="latest">
+%%LATEST%%
+  </ul></section>
+</main>
+<footer>
+  <p>Headlines belong to their publishers. Each one links to the full article on the publisher's site. Stories are grouped by a simple program that compares words, so some matches may be wrong.</p>
+  <p><a href="https://github.com/HValyn/who-covered-it">How it works</a></p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
