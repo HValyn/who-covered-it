@@ -4,7 +4,8 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: "17 * * * *"
+    # GitHub skips many scheduled runs, so ask twice an hour.
+    - cron: "17,47 * * * *"
 permissions:
   contents: read
 concurrency:

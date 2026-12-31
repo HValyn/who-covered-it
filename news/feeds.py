@@ -10,7 +10,7 @@ from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from xml.etree import ElementTree
 
-AGENT = "news-headlines-page/1.0 (reads public RSS feeds once an hour)"
+AGENT = "news-headlines-page/1.0 (reads public RSS feeds at most twice an hour)"
 MAX_BYTES = 5_000_000
 
 

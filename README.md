@@ -2,7 +2,7 @@
 
 [![Update page](https://github.com/HValyn/who-covered-it/actions/workflows/update.yml/badge.svg)](https://github.com/HValyn/who-covered-it/actions/workflows/update.yml)
 
-A news page that **groups headlines by story**, so you can see how Pakistani and world outlets report the same event. It updates itself about once an hour.
+A news page that **groups headlines by story**, so you can see how Pakistani and world outlets report the same event. It updates itself through the day.
 
 **[Open the page](https://hvalyn.github.io/who-covered-it/)**
 
@@ -14,7 +14,7 @@ No AI model, no API key and no server. It is plain Python with nothing to instal
 
 1. **Collect.** Reads the public RSS feeds of 12 outlets and keeps the last 24 hours.
 2. **Group.** Compares the words in each headline and in the feed's short description. Rare words count most: "Sheikhupura" says more about a story than "government". This is TF-IDF with average-link clustering, written from scratch in [`news/group.py`](news/group.py).
-3. **Publish.** GitHub Actions builds one web page and puts it on GitHub Pages.
+3. **Publish.** GitHub Actions builds one web page and puts it on GitHub Pages. It is scheduled twice an hour, but GitHub skips many scheduled runs, so updates can be hours apart. The page shows when it was last updated.
 
 If a feed fails, the page names it and carries on. If most feeds fail, the last good page stays online.
 
